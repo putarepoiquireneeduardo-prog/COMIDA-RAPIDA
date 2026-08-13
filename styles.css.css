@@ -1,0 +1,71 @@
+header{
+    background: linear-gradient(
+        to left,
+        #e0582fac,
+        rgb(177, 146, 89)
+    );
+    list-style: nome;
+    display: flex;
+    align-items: center;
+}
+ul{
+    list-style: nome;
+    display: flex;
+}
+ul li{
+    list-style: none;
+    display: flex;
+    margin: 30px;
+    color: rgb(62, 4, 4);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+
+}
+ul li:hover{
+    color: rgb(137, 196, 48);
+    font-size: xx-large;
+    cursor: pointer;
+}
+footer{
+    background:linear-gradient(
+        to right,
+        rgb(255, 226, 112),
+        rgb(197, 117, 80)
+s
+    );
+}
+.imagenfondo{
+    background-image: url(hamburguesas.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+height: 450px;
+justify-content: center;
+align-items: center;
+display: flex;
+    
+}
+.fondooscuro{
+
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    width: 50%;
+    border-radius: 25px;
+}
+h2{
+    color: antiquewhite;
+    font-size: large;
+}
+.boton{
+    color: rgb(156, 26, 12);
+    background-color: rgb(197, 214, 10);
+    padding: 15px;
+    font-size: medium;
+    border-radius: 30px;
+}
+.boton:hover{
+    color: aquamarine;
+    transform: scale(1.1);
+    cursor: pointer;
+    font-weight: bolder;
+}
